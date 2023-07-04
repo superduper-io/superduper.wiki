@@ -58,7 +58,7 @@ Finally, type `make test` and if all has gone well you should see a couple of do
 
 ## Development workflow
 
-Please take a look at [[Git workflow](https://www.notion.so/Git-workflow-7599f2de2a7f4b3caab63292b2f07a38?pvs=21)](https://www.notion.so/Git-workflow-7599f2de2a7f4b3caab63292b2f07a38?pvs=21) and[[How to use poetry](https://www.notion.so/How-to-use-poetry-3536c96ceba7420d825c02a7a767ffd4?pvs=21)](https://www.notion.so/How-to-use-poetry-3536c96ceba7420d825c02a7a767ffd4?pvs=21) for the basics and some notes and tips.
+Please take a look at [Git workflow](https://www.notion.so/Git-workflow-7599f2de2a7f4b3caab63292b2f07a38?pvs=21) and[[How to use poetry](https://www.notion.so/How-to-use-poetry-3536c96ceba7420d825c02a7a767ffd4?pvs=21) for the basics and some notes and tips.
 
 ### Starting out:
 
@@ -83,7 +83,7 @@ For each new feature or bug fix, create a new branch on your own fork
 ### During reviews:
 
 1. Fix code in response to comments in one of two ways:
-    1. Use `[--fixup` commits](https://blog.sebastian-daschner.com/entries/git-commit-fixup-autosquash)
+    1. Use `--fixup` commits (read [here](https://blog.sebastian-daschner.com/entries/git-commit-fixup-autosquash))
     2. Rebase changes into existing commits and `git push -f`
 2. Update from `main`
 3. Run `make test`
