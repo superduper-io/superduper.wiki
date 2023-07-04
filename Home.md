@@ -34,7 +34,7 @@ If you use an IDE, this probably won’t be necessary.
 
 The code is located at https://github.com/SuperDuperDB/superduperdb-stealth.
 
-We each work on personal forks of this repository, so create your own fork on your personal GitHub account [[here](https://github.com/SuperDuperDB/superduperdb-stealth/fork)](https://github.com/SuperDuperDB/superduperdb-stealth/fork).  
+We each work on personal forks of this repository, so create your own fork on your personal GitHub account [here](https://github.com/SuperDuperDB/superduperdb-stealth/fork).  
 
 From that landing page, click on the green Code button, then Clone, SSH, and then Copy, to get a URL like this: `git@github.com:<your-name-here>/superduperdb-stealth.git` 
 
