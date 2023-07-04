@@ -8,11 +8,11 @@ You will need to globally install the following programs outside your Python env
 - [Docker](https://www.docker.com/), a virtualization system
 - [Poetry](https://python-poetry.org/docs/)](https://python-poetry.org/docs/), a Python package manager (this needs to be at least `1.5.0`)
 
-([MongoDB Community edition](https://www.mongodb.com/docs/manual/administration/install-community/)], our primary database, is now installed through Docker and doesn’t need to be installed locally.)
+([MongoDB Community edition](https://www.mongodb.com/docs/manual/administration/install-community/), our primary database integration, is now installed through Docker and doesn’t need to be installed locally.)
 
 ## Virtual environments
 
-We do all our development in [[Python virtual environments](https://realpython.com/python-virtual-environments-a-primer/)](https://realpython.com/python-virtual-environments-a-primer/) or Docker containers so as not to pollute our system Python installations.  Poetry can [[create and manage](https://python-poetry.org/docs/managing-environments/)](https://python-poetry.org/docs/managing-environments/) a virtual environment if you don’t have one. This involves installing and then activating the project Poetry environment (see [[below](https://www.notion.so/How-to-develop-in-SuperDuperDB-1ebc198084b94e79a24769e8d3ad6746?pvs=21)](https://www.notion.so/How-to-develop-in-SuperDuperDB-1ebc198084b94e79a24769e8d3ad6746?pvs=21) for more details).
+We do all our development in [Python virtual environments](https://realpython.com/python-virtual-environments-a-primer/) or Docker containers so as not to pollute our system Python installations.  Poetry can [create and manage](https://python-poetry.org/docs/managing-environments/) a virtual environment if you don’t have one. This involves installing and then activating the project Poetry environment (see [below](https://www.notion.so/How-to-develop-in-SuperDuperDB-1ebc198084b94e79a24769e8d3ad6746?pvs=21) for more details).
 
 ### Suggestion: making things break if there’s no virtual environment
 
