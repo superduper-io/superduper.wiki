@@ -2,13 +2,13 @@
 
 This development workflow is known to work on some recent MacOS and *nix computers, [specific platform info TBD].
 
-You will need to globally install the following programs outside your Python environment using `[pyenv](https://realpython.com/intro-to-pyenv/)`, [[Brew](https://brew.sh/)](https://brew.sh/), `[apt](https://manpages.ubuntu.com/manpages/xenial/man8/apt.8.html)` or your favorite package manager:
+You will need to globally install the following programs outside your Python environment using [pyenv](https://realpython.com/intro-to-pyenv/), [[Brew](https://brew.sh/)](https://brew.sh/), [apt](https://manpages.ubuntu.com/manpages/xenial/man8/apt.8.html) or your favorite package manager:
 
-- Python [[3.8](https://www.python.org/downloads/release/python-3810/)](https://www.python.org/downloads/release/python-3810/) and [[3.10](https://www.python.org/downloads/release/python-31011/)](https://www.python.org/downloads/release/python-31011/), our minimum and maximum supported versions
-- [[Docker](https://www.docker.com/)](https://www.docker.com/), a virtualization system
-- [[Poetry](https://python-poetry.org/docs/)](https://python-poetry.org/docs/), a Python package manager (this needs to be at least `1.5.0`)
+- Python [3.8](https://www.python.org/downloads/release/python-3810/)](https://www.python.org/downloads/release/python-3810/) and [3.10](https://www.python.org/downloads/release/python-31011/), our minimum and maximum supported versions
+- [Docker](https://www.docker.com/)](https://www.docker.com/), a virtualization system
+- [Poetry](https://python-poetry.org/docs/)](https://python-poetry.org/docs/), a Python package manager (this needs to be at least `1.5.0`)
 
-([[MongoDB Community edition](https://www.mongodb.com/docs/manual/administration/install-community/)](https://www.mongodb.com/docs/manual/administration/install-community/), our primary database, is now installed through Docker and doesn’t need to be installed locally.)
+([MongoDB Community edition](https://www.mongodb.com/docs/manual/administration/install-community/)](https://www.mongodb.com/docs/manual/administration/install-community/), our primary database, is now installed through Docker and doesn’t need to be installed locally.)
 
 ## Virtual environments
 
