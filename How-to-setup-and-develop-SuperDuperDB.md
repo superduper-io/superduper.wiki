@@ -8,7 +8,7 @@ You will need to globally install the following programs outside your Python env
 - [Docker](https://www.docker.com/), a virtualization system
 - And [Poetry](https://python-poetry.org/docs/), a Python package manager (this needs to be at least `1.5.0`)
 
-([MongoDB Community edition](https://www.mongodb.com/docs/manual/administration/install-community/), our primary database integration, is now installed through Docker and doesn’t need to be installed locally.)
+([MongoDB Community edition](https://www.mongodb.com/docs/manual/administration/install-community/), our primary database integration, is now installed through Docker and doesn’t need to be installed locally, at least for running the test-suite.)
 
 ## Virtual environments
 
