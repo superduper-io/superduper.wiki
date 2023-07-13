@@ -1,6 +1,6 @@
 # How to develop in SuperDuperDB
 
-This development workflow is known to work on some recent MacOS and *nix computers, [specific platform info TBD].
+This development workflow is known to work on MacOS and Linux.
 
 You will need to globally install the following programs outside your Python environment using [pyenv](https://realpython.com/intro-to-pyenv/), [Brew](https://brew.sh/), [apt](https://manpages.ubuntu.com/manpages/xenial/man8/apt.8.html) or your favorite package manager.
 
