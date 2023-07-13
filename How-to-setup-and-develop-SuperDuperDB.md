@@ -6,7 +6,7 @@ You will need to globally install the following programs outside your Python env
 
 - Python [3.8](https://www.python.org/downloads/release/python-3810/) and [3.10](https://www.python.org/downloads/release/python-31011/), our minimum and maximum supported versions
 - [Docker](https://www.docker.com/), a virtualization system
-- [Poetry](https://python-poetry.org/docs/)](https://python-poetry.org/docs/), a Python package manager (this needs to be at least `1.5.0`)
+- And [Poetry](https://python-poetry.org/docs/), a Python package manager (this needs to be at least `1.5.0`)
 
 ([MongoDB Community edition](https://www.mongodb.com/docs/manual/administration/install-community/), our primary database integration, is now installed through Docker and doesn’t need to be installed locally.)
 
