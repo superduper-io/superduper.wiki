@@ -1,3 +1,3 @@
-## [Versioning][#versioning]
+## [Versioning](#versioning)
 
 TBD
