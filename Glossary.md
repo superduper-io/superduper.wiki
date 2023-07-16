@@ -1,6 +1,8 @@
-_Please keep these glossary entries in alphabetic order!_
+# SuperduperDB Glossary
 
-# Terms and concepts from the Python code
+_Please keep these glossary entries in alphabetic order within each section._
+
+## Terms from the Python code
 
 ### [Artifact](#artifact)
 
