@@ -35,12 +35,10 @@ The types are:
 
 and corresponding to them, four names and methods
 
-1. Jsonize, `.json()`
-2. Dictize, `.dict()`
-3. BSONize, `.bson()`
-4. Documentize, `.document()`
-
-To resolve: in some existing libraries, `.json()` returns a string (post `json.dumps`)
+1. Jsonize, `.to_json()`
+2. Dictize, `.to_dict()`
+3. BSONize, `.to_bson()`
+4. Documentize, `.to_doc()`
 
 ### Listener
 
