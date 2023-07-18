@@ -30,7 +30,7 @@ A class is "Pydantic" if
 
 ### Start/stop
 
-A start/stop object may be started at most once, and not restarted, and can also become stopped without `stop()` ever being called.  Compare (enable/disable)[#enabledisable].
+A start/stop object may be started at most once, and not restarted, and can also become stopped without `stop()` ever being called.  Compare [enable/disable](#enabledisable).
 
 ### `type_id`
 
