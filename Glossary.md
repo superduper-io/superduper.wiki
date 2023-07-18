@@ -6,7 +6,7 @@ _Please keep these glossary entries in alphabetic order within each section._
 
 ### Artifact
 
-TBD
+An artifact is the saved result of a training session, model run or other computation.  Artifacts may be very large.
 
 ### Enable/disable
 
