@@ -10,7 +10,7 @@ TBD
 
 ### Enable/disable
 
-A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component. Compare [start/stop](#start/stop)
+A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component. Compare [start/stop](#startstop)
 
 
 ### JSONable
@@ -30,7 +30,7 @@ A class is "Pydantic" if
 
 ### Start/stop
 
-A start/stop object may be started at most once, and not restarted, and can also become stopped without `stop()` ever being called.  Compare (Enable-disable)[#enable-disable].
+A start/stop object may be started at most once, and not restarted, and can also become stopped without `stop()` ever being called.  Compare (enable/disable)[#enabledisable].
 
 ### `type_id`
 
