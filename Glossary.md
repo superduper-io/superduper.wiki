@@ -28,9 +28,9 @@ A class is "Pydantic" if
 1. It's derived from `superduperdb.JSONable` which is derived from `pydantic.BaseModel` OR
 2. It's a `pydantic` data class, or equivalently, a `superduperdb.misc.dataclasses` dataclass 
 
-### [Start/stop][#start-stop]
+### [Start/stop](#start-stop)
 
-A start/stop object can be started once, but not restarted, and can also move into a "stopped" state without `stop()` ever being called.
+A start/stop object may be started at most once, and not restarted, and can also become stopped without `stop()` ever being called.  Compare [[#enable-disable]].
 
 ### [type_id](#type_id)
 
