@@ -33,12 +33,12 @@ The types are:
 3. BSON
 4. Document: our `Document` type
 
-and corresponding to them, four names and methods
+and corresponding to them, four verb and four Python methods
 
-1. Jsonize, `.to_json()`
-2. Dictize, `.to_dict()`
-3. BSONize, `.to_bson()`
-4. Documentize, `.to_doc()`
+1. jsonize, `.to_json()`
+2. dictize, `.to_dict()`
+3. bsonize, `.to_bson()`
+4. docize, `.to_doc()`
 
 ### Listener
 
