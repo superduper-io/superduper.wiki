@@ -8,6 +8,10 @@ _Please keep these glossary entries in alphabetic order within each section._
 
 TBD
 
+### [Enable/disable](#enable-disable)
+
+A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component.
+
 
 ### [JSONable](#jsonable)
 
@@ -23,6 +27,10 @@ A class is "Pydantic" if
 
 1. It's derived from `superduperdb.JSONable` which is derived from `pydantic.BaseModel` OR
 2. It's a `pydantic` data class, or equivalently, a `superduperdb.misc.dataclasses` dataclass 
+
+### [Start/stop][#start-stop]
+
+A start/stop object can be started once, but not restarted, and can also move into a "stopped" state without `stop()` ever being called.
 
 ### [type_id](#type_id)
 
