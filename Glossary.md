@@ -6,7 +6,11 @@ _Please keep these glossary entries in alphabetical order within each section._
 
 ### Artifact
 
-An artifact is the saved result of a training session, model run or other computation.  Artifacts may be very large.
+The saved result of a training session, model run or other computation.  Artifacts may be very large.
+
+### Controller
+
+A [Listener](#listener) that also sends messages to its target.
 
 ### Enable/disable
 
@@ -20,6 +24,27 @@ A Python object is JSONable if
 1. It is a [Pydantic class](#pydantic-class), and
 2. if its `.dict()` value can be converted to JSON.
 
+### "Izes": conversions to different Python types.
+
+The types are:
+
+1. JSON: "What json.dump accepts." `None`, `bool`, `Number`, `str`, combined with `list` and string-keyed `dict`s.
+2. Dicty: like JSON except the leaves can be of any type
+3. BSON
+4. Document: our `Document` type
+
+and corresponding to them, four names and methods
+
+1. Jsonize, `.json()`
+2. Dictize, `.dict()`
+3. BSONize, `.bson()`
+4. Documentize, `.document()`
+
+To resolve: in some existing libraries, `.json()` returns a string (post `json.dumps`)
+
+### Listener
+
+A Listener passively accepts events from its target, and then stores or processes them.
 
 ### Pydantic class
 
