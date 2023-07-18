@@ -1,6 +1,6 @@
 # SuperduperDB Glossary
 
-_Please keep these glossary entries in alphabetic order within each section._
+_Please keep these glossary entries in alphabetical order within each section._
 
 ## Terms from the Python code
 
