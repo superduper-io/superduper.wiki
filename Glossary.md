@@ -10,14 +10,14 @@ TBD
 
 ### Enable/disable
 
-A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component.
+A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component. Compare (start/stop)[#start/stop]
 
 
 ### JSONable
 
 A Python object is JSONable if 
 
-1. It is an instance of a [[Pydantic class]] AND
+1. It is a [Pydantic class](#pydantic-class) AND
 2. if its `.dict()` value can be converted to JSON.
 
 
@@ -30,7 +30,7 @@ A class is "Pydantic" if
 
 ### Start/stop
 
-A start/stop object may be started at most once, and not restarted, and can also become stopped without `stop()` ever being called.  Compare [[#enable-disable]].
+A start/stop object may be started at most once, and not restarted, and can also become stopped without `stop()` ever being called.  Compare (Enable-disable)[#enable-disable].
 
 ### `type_id`
 
