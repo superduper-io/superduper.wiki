@@ -39,7 +39,7 @@ A `type_id` is a static class member that uniquely represents a class.
 We use them in two places: for [discriminated unions in Pydantic](https://docs.pydantic.dev/dev-v2/usage/types/unions/#discriminated-unions-aka-tagged-unions), and in distinguishing classes derived from `Component`.
 
 
-### [Versioning](#versioning)
+### Versioning
 
 TBD
 
