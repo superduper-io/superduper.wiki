@@ -17,7 +17,7 @@ A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to
 
 A Python object is JSONable if 
 
-1. It is a [Pydantic class](#pydantic-class) AND
+1. It is a [Pydantic class](#pydantic-class), and
 2. if its `.dict()` value can be converted to JSON.
 
 
@@ -25,7 +25,7 @@ A Python object is JSONable if
 
 A class is "Pydantic" if 
 
-1. It's derived from `superduperdb.JSONable` which is derived from `pydantic.BaseModel` OR
+1. It's derived from `superduperdb.JSONable` which is derived from `pydantic.BaseModel`, or
 2. It's a `pydantic` data class, or equivalently, a `superduperdb.misc.dataclasses` dataclass 
 
 ### Start/stop
