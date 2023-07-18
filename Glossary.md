@@ -10,7 +10,7 @@ TBD
 
 ### Enable/disable
 
-A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component. Compare (start/stop)[#start/stop]
+A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component. Compare [start/stop](#start/stop)
 
 
 ### JSONable
