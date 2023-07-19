@@ -17,13 +17,6 @@ A [Listener](#listener) that also sends messages to its target.
 A "software switch" (i.e. a boolean) that can be turned on and off repeatedly to enable or disable a software component. Compare [start/stop](#startstop)
 
 
-### JSONable
-
-A Python object is JSONable if 
-
-1. It is a [Pydantic class](#pydantic-class), and
-2. if its `.dict()` value can be converted to JSON.
-
 ### "Izes": conversions to different Python types.
 
 The types are:
@@ -39,6 +32,15 @@ and corresponding to them, four verb and four Python methods
 2. dictize, `.to_dict()`
 3. bsonize, `.to_bson()`
 4. docize, `.to_doc()`
+
+
+### JSONable
+
+A Python object is JSONable if 
+
+1. It is a [Pydantic class](#pydantic-class), and
+2. if its `.dict()` value can be converted to JSON.
+
 
 ### Listener
 
