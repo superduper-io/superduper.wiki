@@ -7,7 +7,7 @@ This wiki is designed to maintain content for contributors.
 Before reading this wiki, you'll probably want to check out:
 
 - [home page of the GitHub project](https://github.com/SuperDuperDB/superduperdb)
-- [CONTRIBUTING.md](https://github.com/SuperDuperDB/superduperdb/CONTRIBUTING.md)
+- [CONTRIBUTING.md](https://github.com/SuperDuperDB/superduperdb/blob/main/CONTRIBUTING.md)
 - [SuperDuperDB documentation](https://superduperdb.github.io/superduperdb/)
 
 We need help with the following:
