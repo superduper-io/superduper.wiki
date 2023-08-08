@@ -9,7 +9,7 @@ Before reading this wiki, you'll probably want to check out:
 - [home page of the GitHub project](https://github.com/SuperDuperDB/superduperdb)
 - [CONTRIBUTING.md](https://github.com/SuperDuperDB/superduperdb/blob/main/CONTRIBUTING.md)
 - [SuperDuperDB documentation](https://superduperdb.github.io/superduperdb/)
-- [[GitWorkflow]]
+- [[Git Workflow]]
 
 We need help with the following:
 
