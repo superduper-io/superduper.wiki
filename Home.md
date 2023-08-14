@@ -10,6 +10,8 @@ Before reading this wiki, you'll probably want to check out:
 - [CONTRIBUTING.md](https://github.com/SuperDuperDB/superduperdb/blob/main/CONTRIBUTING.md)
 - [SuperDuperDB documentation](https://superduperdb.github.io/superduperdb/)
 - [[Git Workflow]]
+- [[Faster Builds]]
+
 
 We need help with the following:
 
