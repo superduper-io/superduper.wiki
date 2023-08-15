@@ -1,5 +1,5 @@
-1. Activate [the action workflow "Release"](https://github.com/SuperDuperDB/superduperdb/actions/workflows/release.yaml) with the number you'd like to release with `x.y.z`.
+1. Activate [the action workflow "Release"](https://github.com/SuperDuperDB/superduperdb/actions/workflows/release.yaml) with the number you'd like to release with `X.Y.Z`.
 2. Download the artifact and install the `*.whl` using a fresh `venv`: `pyenv exec python -m venv .venv`.
 3. Run the [minimum working example](https://superduperdb.github.io/superduperdb/getting_started/minimum_working_example.html) in an empty MongoDB database.
-4. Navigate to [releases](https://github.com/SuperDuperDB/superduperdb/releases) and publish the draft with a new tag (it defaults to `main` so definitely change that) corresponding to the release number `x.y.z`. Press "generate release notes" to add a list of commits to the release.
+4. Navigate to [releases](https://github.com/SuperDuperDB/superduperdb/releases) and publish the draft with a new tag `vX.Y.Z` (it defaults to `main` so definitely change that) corresponding to the release number `X.Y.Z`. Press "generate release notes" to add a list of commits to the release.
 5. Move the artifact to `dist/` and run `twine upload dist/* --verbose` which will publish to `pip`
