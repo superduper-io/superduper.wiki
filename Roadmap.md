@@ -1,6 +1,6 @@
 We maintain a high-level roadmap here. See our [GitHub project](https://github.com/orgs/SuperDuperDB/projects/1) for a finer-grained time-line view and [our issues list](https://github.com/SuperDuperDB/superduperdb-stealth/issues).
 
-### July 2023
+### August 2023
 
 - Expanding test-coverage
 - Documentation
