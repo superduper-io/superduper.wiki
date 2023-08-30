@@ -2,7 +2,7 @@ Welcome to the `superduperdb` wiki for contributors.
 
 This wiki is designed to maintain content for contributors.
 
-***Thank-you for considering contributing to SuperDuperDB!***
+***Thank you for considering contributing to SuperDuperDB!***
 
 Before reading this wiki, you'll probably want to check out:
 
