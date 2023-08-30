@@ -1,5 +1,6 @@
-1. Activate [the action workflow "Release"](https://github.com/SuperDuperDB/superduperdb/actions/workflows/release.yaml) with the number you'd like to release with `X.Y.Z`.
-2. Download the artifact and install the `*.whl` using a fresh `venv`: `pyenv exec python -m venv .venv`.
-3. Run the [minimum working example](https://superduperdb.github.io/superduperdb/getting_started/minimum_working_example.html) in an empty MongoDB database.
-4. Navigate to [releases](https://github.com/SuperDuperDB/superduperdb/releases) and publish the draft with a new tag `vX.Y.Z` (it defaults to `main` so definitely change that) corresponding to the release number `X.Y.Z`. Press "generate release notes" to add a list of commits to the release.
-5. Move the artifact to `dist/` and run `twine upload dist/* --verbose` which will publish to `pip`
+1. Navigate to the latest version of `main` on your fork of the repo.
+2. Create a new branch eg `release-vxxx'.
+3. Run `python -m superduperdb release [RELEASE]` from the command line. `RELEASE` can be one of `major`, `minor` or `patch`, depending on what type of release is to be made. This command updates the version number in `__init__.py`, and creates a new Git commit with the tle 'Update to version vX.X.X'.
+4. Open a Pull Request.
+5. After approval and merge to `main`, this will automatically trigger the release action. (_Information: The trigger for the action is actually the name of the commit. The action will be run when a commit that begins 'Update to version ...' is merged to `main`._)
+6. **Please monitor the release action until the upload to PyPI is complete**. This is the responsibility of the author of the PR and is very important. While everything is automated, it is still important to make sure that the machines have not done anything strange. :upside_down_face: 
