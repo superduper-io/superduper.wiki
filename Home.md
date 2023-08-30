@@ -6,11 +6,11 @@ This wiki is designed to maintain content for contributors.
 
 Before reading this wiki, you'll probably want to check out:
 
-- [home page of the GitHub project](https://github.com/SuperDuperDB/superduperdb)
+- [Homepage of the GitHub project](https://github.com/SuperDuperDB/superduperdb)
 - [CONTRIBUTING.md](https://github.com/SuperDuperDB/superduperdb/blob/main/CONTRIBUTING.md)
 - [SuperDuperDB documentation](https://superduperdb.github.io/superduperdb/)
-- [[Git Workflow]]
-- [[Faster Builds]]
+
+If you are here because you want to make a new release, please follow the instructions [here](https://github.com/SuperDuperDB/superduperdb/wiki/Making-a-New-Release).
 
 
 We need help with the following:
