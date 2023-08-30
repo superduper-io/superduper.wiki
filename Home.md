@@ -10,8 +10,6 @@ Before reading this wiki, you'll probably want to check out:
 - [CONTRIBUTING.md](https://github.com/SuperDuperDB/superduperdb/blob/main/CONTRIBUTING.md)
 - [SuperDuperDB documentation](https://superduperdb.github.io/superduperdb/)
 
-If you are here because you want to make a new release, please follow the instructions [here](https://github.com/SuperDuperDB/superduperdb/wiki/Making-a-New-Release).
-
 
 We need help with the following:
 
@@ -25,4 +23,6 @@ Also welcomed:
 - General feedback
 - Reports on how you're using SuperDuperDB in your own work!
 
+### Making a New Release
 
+Please see the instructions [here](https://github.com/SuperDuperDB/superduperdb/wiki/Making-a-New-Release).
