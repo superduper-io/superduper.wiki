@@ -3,10 +3,12 @@ Simply looking at a `defaultdict` dictionary can change its value and break thin
 Suppose you pass your `defaultdict` to a function that says:
 
 ```
+
 try:
     return d[name]
 except KeyError:
   pass
+
 ```
 
 It will add an empty value to the dictionary unexpectedly.
