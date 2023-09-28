@@ -39,5 +39,5 @@ def test_embed():
 2. All future runs of the test will then use the information from this YAML file (so long as it present; if you delete it you return to step 1), rather than submitting a request to the OpenAI API.
 
 #### What else should I remember?
-1. If the API changes in some important way, you should delete the YAML and create a fresh YAML (see [What is the workflow?](What is the workflow?)
+1. If the API changes in some important way, you should delete the YAML and create a fresh YAML (see 'What is the workflow?' above)
 2. You need to check the YAML files into version control. If not, then they won't be present for the CI and actual HTTP requests will be made during every run of the CI.
