@@ -1,4 +1,4 @@
-### Using `vcrpy`
+## Using `vcrpy`
 
 VCR.py simplifies and speeds up tests that make HTTP requests. The first time you run code that is inside a VCR.py context manager or decorated function, VCR.py records all HTTP interactions that take place through the libraries it supports and serializes and writes them to a flat file (in yaml format by default). This flat file is called a cassette. When the relevant piece of code is executed again, VCR.py will read the serialized requests and responses from the aforementioned cassette file, and intercept any HTTP requests that it recognizes from the original test run and return the responses that corresponded to those requests. This means that the requests will not actually result in HTTP traffic, which confers several benefits including:
 
@@ -7,3 +7,36 @@ VCR.py simplifies and speeds up tests that make HTTP requests. The first time yo
 - Increased test execution speed
 
 If the server you are testing against ever changes its API, all you need to do is delete your existing cassette files, and run your tests again. VCR.py will detect the absence of a cassette file and once again record all HTTP interactions, which will update them to correspond to the new API.
+
+### Example
+``` python
+import vcr
+
+from superduperdb.ext.openai.model import OpenAIEmbedding
+
+CASSETTE_DIR = 'test/integration/ext/openai/cassettes'
+
+@vcr.use_cassette(
+    f'{CASSETTE_DIR}/test_embed.yaml',
+    filter_headers=['authorization'],
+)
+def test_embed():
+    e = OpenAIEmbedding(model='text-embedding-ada-002')
+    resp = e.predict('Hello, world!')
+
+    assert len(resp) == e.shape[0]
+    assert all(isinstance(x, float) for x in resp)
+```
+
+#### What is happening here?
+1. `CASSETTE_DIR` refers to the directory where the 'cassettes' (YAML files) are saved
+2. we decorate our test function with `@vcr.use_cassette(FILEPATH)` to tell vcr.py to intercept any HTTP requests for this function
+3. we pass any kwargs to this decorator for any use-case specific needs that we have. The vcr.py docs are best consulted here, but for this particular example we are filtering the headers so that vcr.py does not store any sensitive authorisation material in the YAML files.
+
+#### What is the workflow?
+1. The first time we run the test, an actual HTTP request is made to the OpenAI API. All the information from the request and response are stored in the YAML file at the filepath that we have indicated.
+2. All future runs of the test will then use the information from this YAML file (so long as it present; if you delete it you return to step 1), rather than submitting a request to the OpenAI API.
+
+#### What else should I remember?
+1. If the API changes in some important way, you should delete the YAML and create a fresh YAML (see [What is the workflow?](What is the workflow?)
+2. You need to check the YAML files into version control. If not, then they won't be present for the CI and actual HTTP requests will be made during every run of the CI.
