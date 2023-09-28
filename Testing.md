@@ -32,6 +32,7 @@ def test_embed():
 1. `CASSETTE_DIR` refers to the directory where the 'cassettes' (YAML files) are saved
 2. we decorate our test function with `@vcr.use_cassette(FILEPATH)` to tell vcr.py to intercept any HTTP requests for this function
 3. we pass any kwargs to this decorator for any use-case specific needs that we have. The vcr.py docs are best consulted here, but for this particular example we are filtering the headers so that vcr.py does not store any sensitive authorisation material in the YAML files.
+4. that's it! It's quite easy to get started, and it can be configured for more complex behaviour if needs require (but only the most basic behaviour is currently used in the project)
 
 #### What is the workflow?
 1. The first time we run the test, an actual HTTP request is made to the OpenAI API. All the information from the request and response are stored in the YAML file at the filepath that we have indicated.
