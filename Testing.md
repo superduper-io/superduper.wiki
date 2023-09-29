@@ -12,7 +12,7 @@ If the server you are testing against ever changes its API, all you need to do i
 ``` python
 import vcr
 
-from superduperdb.ext.openai.model import OpenAIImgeCreation
+from superduperdb.ext.openai.model import OpenAIImageCreation
 
 PNG_BYTE_SIGNATURE = b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
 
