@@ -26,13 +26,6 @@ def _record_only_png_signature_in_response(response):
     '''
     if PNG_BYTE_SIGNATURE in response['body']['string']:
         response['body']['string'] = PNG_BYTE_SIGNATURE
-
-    if b'b64_json' in response['body']['string']:
-        # "b64_json": base64.b64encode(PNG_BYTE_SIGNATURE)
-        response['body']['string'] = (
-            b'{\n  \"created\": 1695982982,\n  \"data\": '
-            b'[\n    {\n      \"b64_json\": \"iVBORw0KGgoAAAANSUhEUg==\" } ]}'
-        )
     return response
 
 @vcr.use_cassette(
