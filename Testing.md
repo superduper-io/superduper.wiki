@@ -45,7 +45,7 @@ def test_create_url():
 
 #### What is happening here?
 1. `CASSETTE_DIR` refers to the directory where the 'cassettes' (YAML files) are saved
-2. `PNG_BYTE_SIGNATURE` refers to the first bytes in a byte sequence that denote that it is a PNG file
+2. `PNG_BYTE_SIGNATURE` refers to the first bytes in a byte sequence that denote a PNG image
 3. we decorate our test function with `@vcr.use_cassette(FILEPATH)` to tell vcr.py to intercept any HTTP requests for this function
 4. we pass any kwargs to this decorator for any use-case specific needs that we have. The vcr.py docs are best consulted here, but for this particular example we are filtering the headers so that vcr.py does not store any sensitive authorisation material in the YAML files, and
 we are also filtering the response so that only `PNG_BYTE_SIGNATURE` is included in the response. If we did not filter the response, we would end up with a large PNG image stored as part of our YAML.
