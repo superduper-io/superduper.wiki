@@ -23,7 +23,7 @@ Every team is assigned to work towards achieving a designated milestone.
 - Teams are responsible for completing the epics and stories assigned to their milestone.
 - Regular updates and the return on the status channel are essential for monitoring and adjustments.
 
-# Epics, Stories, and Tasks
+# Milestones, Epics, Stories, and Tasks
 
 ## Definition
 - **Milestone:** A significant project phase with strategic goals.
