@@ -9,7 +9,7 @@ Organizing different teams around milestones enhances predictability in results,
 ## Key Points
 - Each milestone represents a significant phase in the project, encompassing one or more epics.
 - Milestones provide a framework for estimating the scope and duration of epics, thus offering a sense of completion and progress.
-- We will have milestones for OSS, Infra, Design partnerships, Tech Partnerships, Management - different teams are on each, but some people are in more than one, for example, Fernando, Duncan and Anita.
+- We will have milestones for OSS, Infra, Design partnerships, Tech Partnerships, Management - different teams are on each, but some people are in more than one.
 
 # Team Organization and Milestones
 
