@@ -44,7 +44,7 @@ Quick definitions: a git *repository* is a collection of git commits (represente
 
 To *fork* a repository is to make a copy of those commits, names and files into a new repository. A *****clone***** is a copy of a repository onto disk.
 
-In this project, there is one main [fork](https://github.com/SuperDuperDB/superduperdb-stealth), with one key branch, named `SuperDuperDB/superduperdb-stealth/main` or just `main` . `main` is the single source of truth, and is updated frequently. 
+In this project, there is one main [fork](https://github.com/SuperDuperDB/superduperdb), with one key branch, named `SuperDuperDB/superduperdb/main` or just `main` . `main` is the single source of truth, and is updated frequently. 
 
 Developers work in disposable, short-term branches in their own fork `<your-github-name>/SuperDuperDB/<your-branch-name>` but stays very close to `main` with frequent small rebases, mostly without manual intervention. Pulling small commits frequently reduces risk and is good for rapid development, and it’s also more fun.
 
@@ -52,7 +52,7 @@ No merge commits, no automatic squashes, we rely on our git rewriting skills as 
 
 ### How to create a fork
 
-1. Go here: https://github.com/SuperDuperDB/superduperdb-stealth
+1. Go here: https://github.com/SuperDuperDB/superduperdb
 2. Click on **Fork** near the upper right
 3. Create a fork under your own personal GitHub account
 
@@ -61,9 +61,9 @@ Now there are two cases.
 If you *do not* have an existing clone, go to some convenient parent directory and type:
 
 ```bash
-git clone git@github.com:SuperDuperDB/superduperdb-stealth.git
-cd superduperdb-stealth
-git remote add upstream git@github.com:SuperDuperDB/superduperdb-stealth.git 
+git clone git@github.com:SuperDuperDB/superduperdb.git
+cd superduperdb
+git remote add upstream git@github.com:SuperDuperDB/superduperdb.git 
 git fetch
 ```
 
@@ -75,22 +75,22 @@ Or, if you *do* have a clone of the main repository on your disk already, Duncan
 You should see:
 
 ```bash
-origin	[git@github.com](mailto:git@github.com):SuperDuperDB/superduperdb-stealth.git (fetch)
-origin	[git@github.com](mailto:git@github.com):SuperDuperDB/superduperdb-stealth.git (push)
+origin	[git@github.com](mailto:git@github.com):SuperDuperDB/superduperdb.git (fetch)
+origin	[git@github.com](mailto:git@github.com):SuperDuperDB/superduperdb.git (push)
 ```
 
 If so, continue by entering:
 
 ```bash
-git remote set-url origin [git@github.com](mailto:git@github.com):<your-name>/superduperdb-stealth.git
-git remote add upstream [git@github.com](mailto:git@github.com):SuperDuperDB/superduperdb-stealth.git
+git remote set-url origin [git@github.com](mailto:git@github.com):<your-name>/superduperdb.git
+git remote add upstream [git@github.com](mailto:git@github.com):SuperDuperDB/superduperdb.git
 git fetch
 ```
 
 You should see something like:
 
 ```jsx
-From [github.com](http://github.com/):<your-name>/superduperdb-stealth
+From [github.com](http://github.com/):<your-name>/superduperdb
  - [deleted]         (none)     -> origin/bug/67/fix-demo
  - [deleted]         (none)     -> origin/feature/21/support-for-ray-serving
  - [deleted]         (none)     -> origin/feature/33/openai
@@ -103,7 +103,7 @@ From [github.com](http://github.com/):<your-name>/superduperdb-stealth
 
 I suggest adding these git configs before you go on.
 
-In a shell in the `superduperdb-stealth` directory, type:
+In a shell in the `superduperdb` directory, type:
 
 ```bash
 git config merge.rebase true
@@ -161,13 +161,13 @@ If you have `gitz`, use `git go pull`
 
 Otherwise, if you have recently pushed on your fork,
 
-`open [https://github.com/SuperDuperDB/superduperdb-stealth/](https://github.com/SuperDuperDB/superduperdb-stealth/)`
+`open [https://github.com/SuperDuperDB/superduperdb/](https://github.com/SuperDuperDB/superduperdb/)`
 
 and there will be a prompt for a pull request there automatically.
 
 At any time you can go to:
 
-`open https://github.com/<your-name>/superduperdb-stealth/branches`
+`open https://github.com/<your-name>/superduperdb/branches`
 
 in your repository, and each branch has a button to go to its pull request.
 
