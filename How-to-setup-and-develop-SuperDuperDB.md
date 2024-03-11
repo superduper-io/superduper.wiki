@@ -32,17 +32,17 @@ If you use an IDE, this probably won’t be necessary.
 
 ## Getting the code
 
-The code is located at https://github.com/SuperDuperDB/superduperdb-stealth.
+The code is located at https://github.com/SuperDuperDB/superduperdb.
 
-We each work on personal forks of this repository, so create your own fork on your personal GitHub account [here](https://github.com/SuperDuperDB/superduperdb-stealth/fork).  
+We each work on personal forks of this repository, so create your own fork on your personal GitHub account [here](https://github.com/SuperDuperDB/superduperdb/fork).  
 
-From that landing page, click on the green Code button, then Clone, SSH, and then Copy, to get a URL like this: `git@github.com:<your-name-here>/superduperdb-stealth.git` 
+From that landing page, click on the green Code button, then Clone, SSH, and then Copy, to get a URL like this: `git@github.com:<your-name-here>/superduperdb.git` 
 
 Go to the parent of the directory you want to work in, type `git clone` and paste that URL, to get something like:
 
-`git clone git@github.com:<your-name-here>/superduperdb-stealth.git` 
+`git clone git@github.com:<your-name-here>/superduperdb.git` 
 
-Now type `cd superduperdb-stealth`. All operations are done in this directory.
+Now type `cd superduperdb`. All operations are done in this directory.
 
 Either create a new Python 3.8 virtual environment and make sure it’s active, or make sure that `python` is not in your `PATH`, so poetry will create a new virtual environment for you in a cache.
 
@@ -52,7 +52,7 @@ This step downloads different software depending on your hardware and software c
 
 Make sure that Docker is running.
 
-Finally, type `make test` and if all has gone well you should see a couple of dozen lines of success messages, and about fifty lines of warnings from other packages, see https://github.com/SuperDuperDB/superduperdb-stealth/issues/219.
+Finally, type `make test` and if all has gone well you should see a couple of dozen lines of success messages, and about fifty lines of warnings from other packages, see https://github.com/SuperDuperDB/superduperdb/issues/219.
 
 `make test` will be quite slow on the first run, as it loads a Docker and compiles all the Python, but subsequent runs will be quite fast.  If progress stops for more than a few seconds, then it is likely a problem communicating with a Docker container.
 
